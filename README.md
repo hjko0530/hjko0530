@@ -2,7 +2,7 @@
 
 I'm a senior in Electrical Engineering at National Taiwan University. I work on **vision-language models whose reasoning stays faithful to what they see and do**, for physical reasoning and robotics.
 
-Website: **[hjko0530.github.io](https://hjko0530.github.io)** · [Paper](https://arxiv.org/abs/2607.06522) · [Email](mailto:hjkenko93@gmail.com)
+**[Personal Website](https://hjko0530.github.io)** · [Paper](https://arxiv.org/abs/2607.06522) · [Email](mailto:hjkenko93@gmail.com)
 
 ## Research
 
