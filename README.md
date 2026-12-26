@@ -6,7 +6,7 @@ I'm a senior in Electrical Engineering at National Taiwan University. I work on 
 
 ## Research
 
-**[VAORA](https://github.com/vaora-proj/VAORA)** · ICML 2026 Workshop on RL from World Feedback · co-first author
+**[VAORA](https://github.com/vaora-proj/VAORA)** · ICML 2026 Workshop on RL from World Feedback · first author
 
 A reinforcement learning reward that checks a model's reasoning against a physics simulator. It raised Qwen3-VL-8B to 52.6% on unseen PHYRE tasks, above Gemini 3.1 Pro (50.9%). [Project page](https://vaora-proj.github.io/)
 
