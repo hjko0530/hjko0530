@@ -10,6 +10,10 @@ I'm a senior in Electrical Engineering at National Taiwan University. I work on 
 
 A reinforcement learning reward that checks a model's reasoning against a physics simulator. It raised Qwen3-VL-8B to 52.6% on unseen PHYRE tasks, above Gemini 3.1 Pro (50.9%). [Project page](https://vaora-proj.github.io/)
 
+**[VLM Prior Hallucination](https://github.com/hjko0530/vlm-prior-hallucination)** · UC Irvine, advised by Prof. Ian Harris · Summer 2026
+
+When an image is unclear, a vision-language model often answers from what it learned in pretraining, not from what it sees. I steer the model's internal activations to correct this. On images that contradict common sense (CDH-Bench), accuracy for Qwen2.5-VL-7B rose from 44.8% to 51.8% when blurred and from 61.8% to 65.2% when clear.
+
 ## Course and team projects
 
 | Project | What it does | Built with |
