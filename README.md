@@ -2,11 +2,12 @@
 
 I'm a senior in Electrical Engineering at National Taiwan University. I work on **vision-language models whose reasoning stays faithful to what they see and do**, for physical reasoning and robotics.
 
-[Website](https://hjko0530.github.io) · [Paper](https://arxiv.org/abs/2607.06522) · [Email](mailto:hjkenko93@gmail.com)
+Website: **[hjko0530.github.io](https://hjko0530.github.io)** · [Paper](https://arxiv.org/abs/2607.06522) · [Email](mailto:hjkenko93@gmail.com)
 
 ## Research
 
 **[VAORA](https://github.com/vaora-proj/VAORA)** · ICML 2026 Workshop on RL from World Feedback · co-first author
+
 A reinforcement learning reward that checks a model's reasoning against a physics simulator. It raised Qwen3-VL-8B to 52.6% on unseen PHYRE tasks, above Gemini 3.1 Pro (50.9%). [Project page](https://vaora-proj.github.io/)
 
 ## Course and team projects
